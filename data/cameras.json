@@ -1,0 +1,12 @@
+[
+  {
+    "id": "sony-a7iv",
+    "name": "Sony A7 IV",
+    "pricePerDay": 500000
+  },
+  {
+    "id": "canon-r6",
+    "name": "Canon EOS R6",
+    "pricePerDay": 450000
+  }
+]
